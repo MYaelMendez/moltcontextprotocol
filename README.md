@@ -1,5 +1,7 @@
 # mcpfs
 
+> **æ Studio development · Codex 🚧⌨️** — [Pi 500 keyboard foundation](examples/pi500-keyboard/README.md): a standalone Python terminal controller with Unicode editing, typed local proposals and tests. [Design and build process](docs/pi500/BUILD_FROM_HERE.md). Physical Pi acceptance and media-provider integration remain pending; the upstream mcpfs documentation follows.
+
 Expose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted tool as a shell command with named options or JSON input.
 
 **mcpfs is a developer demo and is not production ready. Only use it with MCP servers you trust.** Mounting a server processes its catalog immediately, before you open a file or run a tool. A slow or faulty server can delay startup for every server on the same mount.
@@ -220,3 +222,4 @@ cargo test --locked -p mcpfs-fusefs --test linux_mount -- --ignored
 ## License
 
 Copyright (c) 2026 OpenAI. mcpfs is licensed under the [Apache License, Version 2.0](LICENSE).
+

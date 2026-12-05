@@ -1,0 +1,44 @@
+{
+  "recorded_date": "2026-12-05",
+  "repository_base": "48b359f59fb58b7d679594d42dadaa205fd2e62c",
+  "branch": "feat/pi500-keyboard",
+  "environment": {
+    "python": "3.12.16",
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "checks": {
+    "tests_run": 29,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suite_success": true,
+    "pseudo_terminal_tests": 2,
+    "doctor_cli": "passed",
+    "sample_replay": "passed"
+  },
+  "not_run": [
+    "physical Raspberry Pi 500 keyboard",
+    "arm64 device execution",
+    "keyboard firmware/configuration",
+    "Rust/Cargo workspace build",
+    "MCP/FUSE/virtio-fs integration",
+    "LibVLC/FFmpeg playback or rendering"
+  ],
+  "doctor_observation": {
+    "schema": "ae.keyboard.doctor.v1",
+    "system": "Linux",
+    "machine": "x86_64",
+    "python": "3.12.16",
+    "device_tree_model": null,
+    "matching_usb_keyboards": [],
+    "locale_encoding": "UTF-8",
+    "terminal": "dumb",
+    "stdin_is_tty": false,
+    "curses_available": true,
+    "hardware_acceptance": "not_run",
+    "provider": "unbound",
+    "scope": "read-only environment observations; no firmware/input-device access"
+  },
+  "scope": "Focused-terminal reference implementation and local proposals; no execution provider or authorization grant"
+}
